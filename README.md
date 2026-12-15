@@ -9,6 +9,8 @@ Trang tĩnh **một file** (`index.html`) giúp người bệnh xem lịch khám
 | <img src="anh/anh-demo-dien-thoai.png" width="300"> | <img src="anh/anh-demo-may-tinh.png" width="520"> |
 
 ## Chạy thử
+Lần đầu mở trang sẽ hiện **popup video giới thiệu** (`video-gioi-thieu.mp4`); bấm “Vào tra lịch ngay”, dấu ×, phím Esc hoặc xem hết là vào trang. Xem lại bằng nút ở chân trang hoặc `?gioithieu=1`.
+
 Mở `index.html` bằng trình duyệt. Thử giờ/ngày: `index.html?gio=17` (sau giờ khám), `index.html?ngay=2026-12-13&gio=9` (Chủ nhật), `?giangsinh=0` (tắt trang trí).
 
 ## Cấu trúc
